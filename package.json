@@ -1,0 +1,26 @@
+{
+  "name": "open-inter",
+  "version": "1.0.0",
+  "description": "AI Agent APP with Meeting Mode and Chat Mode",
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/client/main.tsx --outdir public/dist --target browser --minify",
+    "dev": "bun run build && bun run --watch src/server.ts",
+    "start": "bun run build && bun run src/server.ts"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "i18next": "^25.8.13",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-i18next": "^16.5.4",
+    "react-router-dom": "^7.13.0",
+    "smol-toml": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "bun-types": "latest"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
